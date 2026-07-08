@@ -1,0 +1,72 @@
+
+
+.toda-la-tarea {
+    background-color: #121212;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+h1{
+    color:#c9c9c9;
+}
+
+.BP{
+    color:#c9c9c9;
+}
+.Figma{
+    color:#c9c9c9;
+}
+.Can-i-use{
+    color:#c9c9c9;
+}
+
+.btn-turnos {
+    background-color: #f3be43; 
+    color: #565656; 
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 24px; 
+    border-radius: 12px;  
+    border: none;
+    cursor: pointer;  
+    font-family: Arial, sans-serif; 
+    
+}
+.btn-turnos:hover {
+    color: #0056b3; 
+}
+.cajita-blanca{
+    background-color: #ffffff;
+    padding: 10px 20px;  
+    display: inline-block;          
+}
+
+.btn-figma {
+    background-color: #000000; 
+    color: #ffffff; 
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 24px; 
+    border-radius: 10px;  
+    border: none; 
+    cursor: pointer; 
+    font-family: Arial, sans-serif; 
+}
+.cajita-blanca-dos{
+    background-color: #ffffff;
+    padding: 10px 20px;  
+    display: inline-block;
+}
+
+.GitHub{ 
+    color:#b09b75;
+}
+.res-amarillo {
+    color: #f3be43; 
+}
+.cajita-blanca-tres{
+    background-color: #18150f;
+    padding: 10px 20px;  
+    display: inline-block;
+}
